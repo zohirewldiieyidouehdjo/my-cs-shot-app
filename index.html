@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CS Shot Mini App</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <style>
+        body { font-family: sans-serif; background: #121212; color: white; text-align: center; margin: 0; }
+        .header { background: #1f1f1f; padding: 20px; border-bottom: 2px solid #333; }
+        .balance { font-size: 24px; color: #4caf50; font-weight: bold; }
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; padding: 20px; }
+        .card { background: #252525; padding: 15px; border-radius: 10px; border: 1px solid #444; }
+        .card img { width: 100%; border-radius: 5px; }
+        .card h3 { font-size: 14px; margin: 10px 0; }
+        .btn-buy { background: #ff9800; border: none; padding: 8px 15px; border-radius: 5px; color: white; font-weight: bold; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h2>SKINOZ - Store</h2>
+        <div class="balance">Sizning balansingiz: <span id="user_bal">1200 $</span></div>
+    </div>
+
+    <div class="grid">
+        <div class="card">
+            <img src="https://api.dicebear.com/7.x/bottts/svg?seed=AK47" alt="Skin">
+            <h3>AK-47 | Redline</h3>
+            <button class="btn-buy">Olish - 500$</button>
+        </div>
+        <div class="card">
+            <img src="https://api.dicebear.com/7.x/bottts/svg?seed=M4A4" alt="Skin">
+            <h3>M4A4 | Howl</h3>
+            <button class="btn-buy">Olish - 800$</button>
+        </div>
+    </div>
+
+    <script>
+        let tg = window.Telegram.WebApp;
+        tg.expand(); // Oynani to'liq ekranga ochish
+    </script>
+</body>
+</html>
